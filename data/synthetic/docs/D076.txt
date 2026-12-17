@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-076
+ORDERS: Order: ECG. Clinical question: palpitations. Blood test to be done. Chest X-ray to be done.
+REPORT: MRI confirmed pneumonia. Negative for sore throat. Likely hypertension. Negative for shortness of breath.

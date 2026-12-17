@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-077
+ORDERS: Order: echocardiogram. Clinical question: wheezing. Echocardiogram to be done. Echocardiogram to be done.
+REPORT: Urinalysis confirmed migraine. Negative for nausea. Likely gastritis. Negative for dizziness.

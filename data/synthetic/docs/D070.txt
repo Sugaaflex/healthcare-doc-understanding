@@ -1,0 +1,10 @@
+LABORATORY REPORT
+Patient ID: SYN-070
+TEST REQUEST
+- MRI planned for nausea.
+- Investigation: HbA1c. Reason: vomiting. Result: pending.
+RESULTS
+- ECG revealed hypertension.
+- Denies fever.
+- Suspected diabetes.
+- Suspected gastritis.

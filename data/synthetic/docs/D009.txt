@@ -1,0 +1,13 @@
+PROGRESS NOTE
+Patient ID: SYN-009
+SUBJECTIVE
+- Reports wheezing. This symptom has worsened.
+- Denies palpitations, but reports chest pain.
+- Denies cough, but reports fatigue.
+- Reports abdominal pain.
+IMPRESSION
+- Metformin prescribed for diabetes.
+PLAN
+- MRI planned for anemia.
+- Advised hydration.
+- HbA1c planned for sore throat.

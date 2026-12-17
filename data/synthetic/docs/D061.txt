@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-061
+LAB REQUEST: Test: ultrasound. Indication: cough. Result: not documented. MRI was ordered.
+FINDINGS: Blood test showed hypertension. ECG showed bronchitis. Chest X-ray showed pneumonia.

@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Patient ID: SYN-055
+PAST HISTORY
+- Previous hypertension.
+- Gastritis, hypertension.
+FAMILY HISTORY
+- Diabetes, bronchitis.
+HOSPITAL STAY
+- Given amoxicillin for asthma.
+- Blood test indicated arthritis.
+- Loss of appetite noted.
+- Vomiting noted.
+DISCHARGE PLAN
+- Request ECG.
+- Rest was suggested.

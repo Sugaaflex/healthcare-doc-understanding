@@ -1,0 +1,1090 @@
+{
+  "split": "dev",
+  "n_docs": 20,
+  "classes": [
+    "SYMPTOM",
+    "PROBLEM",
+    "MEDICATION",
+    "TEST",
+    "TREATMENT",
+    "PROCEDURE"
+  ],
+  "systems": {
+    "B0": {
+      "entities_strict": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 66,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9041095890410958,
+            "f1": 0.9496402877697842,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 202,
+          "fp": 0,
+          "fn": 18,
+          "precision": 1.0,
+          "recall": 0.9181818181818182,
+          "f1": 0.957345971563981
+        },
+        "macro_f1": 0.9441297943702919
+      },
+      "entities_relaxed": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 66,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.9041095890410958,
+            "f1": 0.9496402877697842,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 202,
+          "fp": 0,
+          "fn": 18,
+          "precision": 1.0,
+          "recall": 0.9181818181818182,
+          "f1": 0.957345971563981
+        },
+        "macro_f1": 0.9441297943702919
+      },
+      "micro_f1_ci95_doc_bootstrap": [
+        0.9403341288782816,
+        0.9749430523917996
+      ],
+      "context": {
+        "matched_mentions": 202,
+        "accuracy": {
+          "assertion": 0.9504950495049505,
+          "temporality": 0.6782178217821783,
+          "experiencer": 0.9306930693069307
+        },
+        "assertion_confusion": {
+          "present": {
+            "present": 192
+          },
+          "absent": {
+            "present": 5
+          },
+          "possible": {
+            "present": 5
+          }
+        },
+        "absent_to_present_errors": 5,
+        "joint_context_accuracy": 0.6534653465346535,
+        "conditional_fact_correctness": 0.6534653465346535,
+        "end_to_end_fact_recall": 0.6,
+        "end_to_end_fact_precision": 0.6534653465346535,
+        "facts_correct": 132,
+        "gold_facts": 220,
+        "predicted_facts": 202
+      },
+      "review": {
+        "predicted_mentions": 202,
+        "unflagged": 202,
+        "coverage": 1.0,
+        "error_rate_before_review_filter": 0.3465346534653465,
+        "accepted_error_rate": 0.3465346534653465,
+        "errors_routed_to_review": 0,
+        "errors_total": 70
+      },
+      "invalid_exports": 0,
+      "illegal_bio_transitions_repaired": 0,
+      "runtime_ms_per_doc": {
+        "median": 1.520674500000041,
+        "p95": 1.8263009999373025,
+        "mean": 1.5042921500082684
+      }
+    },
+    "B1": {
+      "entities_strict": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 69,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.971830985915493,
+            "recall": 0.9452054794520548,
+            "f1": 0.9583333333333334,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 204,
+          "fp": 3,
+          "fn": 16,
+          "precision": 0.9855072463768116,
+          "recall": 0.9272727272727272,
+          "f1": 0.955503512880562
+        },
+        "macro_f1": 0.9314427207986591
+      },
+      "entities_relaxed": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 70,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.9859154929577465,
+            "recall": 0.958904109589041,
+            "f1": 0.9722222222222222,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 205,
+          "fp": 2,
+          "fn": 15,
+          "precision": 0.9903381642512077,
+          "recall": 0.9318181818181818,
+          "f1": 0.9601873536299765
+        },
+        "macro_f1": 0.933757535613474
+      },
+      "micro_f1_ci95_doc_bootstrap": [
+        0.9354120267260579,
+        0.9761904761904762
+      ],
+      "context": {
+        "matched_mentions": 204,
+        "accuracy": {
+          "assertion": 0.9509803921568627,
+          "temporality": 0.6813725490196079,
+          "experiencer": 0.9264705882352942
+        },
+        "assertion_confusion": {
+          "present": {
+            "present": 194
+          },
+          "absent": {
+            "present": 5
+          },
+          "possible": {
+            "present": 5
+          }
+        },
+        "absent_to_present_errors": 5,
+        "joint_context_accuracy": 0.6568627450980392,
+        "conditional_fact_correctness": 0.6568627450980392,
+        "end_to_end_fact_recall": 0.6090909090909091,
+        "end_to_end_fact_precision": 0.6473429951690821,
+        "facts_correct": 134,
+        "gold_facts": 220,
+        "predicted_facts": 207
+      },
+      "review": {
+        "predicted_mentions": 207,
+        "unflagged": 207,
+        "coverage": 1.0,
+        "error_rate_before_review_filter": 0.3526570048309179,
+        "accepted_error_rate": 0.3526570048309179,
+        "errors_routed_to_review": 0,
+        "errors_total": 73
+      },
+      "invalid_exports": 0,
+      "illegal_bio_transitions_repaired": 0,
+      "runtime_ms_per_doc": {
+        "median": 2.3444850000373663,
+        "p95": 2.798986000016157,
+        "mean": 2.3199363000060202
+      }
+    },
+    "B2": {
+      "entities_strict": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 69,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.971830985915493,
+            "recall": 0.9452054794520548,
+            "f1": 0.9583333333333334,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 204,
+          "fp": 3,
+          "fn": 16,
+          "precision": 0.9855072463768116,
+          "recall": 0.9272727272727272,
+          "f1": 0.955503512880562
+        },
+        "macro_f1": 0.9314427207986591
+      },
+      "entities_relaxed": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 70,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.9859154929577465,
+            "recall": 0.958904109589041,
+            "f1": 0.9722222222222222,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 205,
+          "fp": 2,
+          "fn": 15,
+          "precision": 0.9903381642512077,
+          "recall": 0.9318181818181818,
+          "f1": 0.9601873536299765
+        },
+        "macro_f1": 0.933757535613474
+      },
+      "micro_f1_ci95_doc_bootstrap": [
+        0.9354120267260579,
+        0.9761904761904762
+      ],
+      "context": {
+        "matched_mentions": 204,
+        "accuracy": {
+          "assertion": 1.0,
+          "temporality": 1.0,
+          "experiencer": 1.0
+        },
+        "assertion_confusion": {
+          "present": {
+            "present": 194
+          },
+          "absent": {
+            "absent": 5
+          },
+          "possible": {
+            "possible": 5
+          }
+        },
+        "absent_to_present_errors": 0,
+        "joint_context_accuracy": 1.0,
+        "conditional_fact_correctness": 1.0,
+        "end_to_end_fact_recall": 0.9272727272727272,
+        "end_to_end_fact_precision": 0.9855072463768116,
+        "facts_correct": 204,
+        "gold_facts": 220,
+        "predicted_facts": 207
+      },
+      "review": {
+        "predicted_mentions": 207,
+        "unflagged": 207,
+        "coverage": 1.0,
+        "error_rate_before_review_filter": 0.014492753623188406,
+        "accepted_error_rate": 0.014492753623188406,
+        "errors_routed_to_review": 0,
+        "errors_total": 3
+      },
+      "invalid_exports": 0,
+      "illegal_bio_transitions_repaired": 0,
+      "runtime_ms_per_doc": {
+        "median": 2.715992999981154,
+        "p95": 3.158149000000776,
+        "mean": 2.6796057500007464
+      }
+    },
+    "B3": {
+      "entities_strict": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 69,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.971830985915493,
+            "recall": 0.9452054794520548,
+            "f1": 0.9583333333333334,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 204,
+          "fp": 3,
+          "fn": 16,
+          "precision": 0.9855072463768116,
+          "recall": 0.9272727272727272,
+          "f1": 0.955503512880562
+        },
+        "macro_f1": 0.9314427207986591
+      },
+      "entities_relaxed": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 70,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.9859154929577465,
+            "recall": 0.958904109589041,
+            "f1": 0.9722222222222222,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 205,
+          "fp": 2,
+          "fn": 15,
+          "precision": 0.9903381642512077,
+          "recall": 0.9318181818181818,
+          "f1": 0.9601873536299765
+        },
+        "macro_f1": 0.933757535613474
+      },
+      "micro_f1_ci95_doc_bootstrap": [
+        0.9354120267260579,
+        0.9761904761904762
+      ],
+      "context": {
+        "matched_mentions": 204,
+        "accuracy": {
+          "assertion": 1.0,
+          "temporality": 1.0,
+          "experiencer": 1.0
+        },
+        "assertion_confusion": {
+          "present": {
+            "present": 194
+          },
+          "absent": {
+            "absent": 5
+          },
+          "possible": {
+            "possible": 5
+          }
+        },
+        "absent_to_present_errors": 0,
+        "joint_context_accuracy": 1.0,
+        "conditional_fact_correctness": 1.0,
+        "end_to_end_fact_recall": 0.9272727272727272,
+        "end_to_end_fact_precision": 0.9855072463768116,
+        "facts_correct": 204,
+        "gold_facts": 220,
+        "predicted_facts": 207
+      },
+      "review": {
+        "predicted_mentions": 207,
+        "unflagged": 204,
+        "coverage": 0.9855072463768116,
+        "error_rate_before_review_filter": 0.014492753623188406,
+        "accepted_error_rate": 0.0,
+        "errors_routed_to_review": 3,
+        "errors_total": 3
+      },
+      "invalid_exports": 0,
+      "illegal_bio_transitions_repaired": 0,
+      "runtime_ms_per_doc": {
+        "median": 2.988073000096847,
+        "p95": 3.220932999965953,
+        "mean": 2.9212163500005772
+      },
+      "relations": {
+        "per_type": {
+          "treated_by": {
+            "tp": 13,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.8666666666666667,
+            "f1": 0.9285714285714286
+          },
+          "corefers_to": {
+            "tp": 10,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "investigated_by": {
+            "tp": 11,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.7333333333333333,
+            "f1": 0.8461538461538461
+          },
+          "reveals": {
+            "tp": 19,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1": 0.9743589743589743
+          }
+        },
+        "micro": {
+          "tp": 53,
+          "fp": 0,
+          "fn": 7,
+          "precision": 1.0,
+          "recall": 0.8833333333333333,
+          "f1": 0.9380530973451328
+        }
+      },
+      "coref": {
+        "ambiguous_references_gold": 5,
+        "abstained_correctly": 5
+      }
+    }
+  },
+  "oracle": {
+    "context": {
+      "matched_mentions": 220,
+      "accuracy": {
+        "assertion": 1.0,
+        "temporality": 1.0,
+        "experiencer": 1.0
+      },
+      "assertion_confusion": {
+        "present": {
+          "present": 210
+        },
+        "absent": {
+          "absent": 5
+        },
+        "possible": {
+          "possible": 5
+        }
+      },
+      "absent_to_present_errors": 0,
+      "joint_context_accuracy": 1.0,
+      "conditional_fact_correctness": 1.0,
+      "end_to_end_fact_recall": 1.0,
+      "end_to_end_fact_precision": 1.0,
+      "facts_correct": 220,
+      "gold_facts": 220,
+      "predicted_facts": 220
+    },
+    "relations": {
+      "per_type": {
+        "treated_by": {
+          "tp": 15,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "corefers_to": {
+          "tp": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "investigated_by": {
+          "tp": 15,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "reveals": {
+          "tp": 20,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "micro": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "coref": {
+      "ambiguous_references_gold": 5,
+      "abstained_correctly": 5
+    },
+    "invalid_exports": 0
+  },
+  "ocr": {
+    "digital_pdf": {
+      "CER_mean": 0.0,
+      "WER_mean": 0.0,
+      "pages_flagged_low_quality": 0,
+      "n_docs": 20,
+      "text_level_entities": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 69,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.971830985915493,
+            "recall": 0.9452054794520548,
+            "f1": 0.9583333333333334,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 204,
+          "fp": 3,
+          "fn": 16,
+          "precision": 0.9855072463768116,
+          "recall": 0.9272727272727272,
+          "f1": 0.955503512880562
+        },
+        "macro_f1": 0.9314427207986591
+      }
+    },
+    "scan_clean": {
+      "CER_mean": 0.0,
+      "WER_mean": 0.0,
+      "pages_flagged_low_quality": 0,
+      "n_docs": 20,
+      "text_level_entities": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 69,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 69,
+            "fp": 2,
+            "fn": 4,
+            "precision": 0.971830985915493,
+            "recall": 0.9452054794520548,
+            "f1": 0.9583333333333334,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 36,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 204,
+          "fp": 3,
+          "fn": 16,
+          "precision": 0.9855072463768116,
+          "recall": 0.9272727272727272,
+          "f1": 0.955503512880562
+        },
+        "macro_f1": 0.9314427207986591
+      }
+    },
+    "scan_degraded": {
+      "CER_mean": 0.04295689601626988,
+      "WER_mean": 0.2238567053727686,
+      "pages_flagged_low_quality": 0,
+      "n_docs": 20,
+      "text_level_entities": {
+        "per_class": {
+          "SYMPTOM": {
+            "tp": 67,
+            "fp": 1,
+            "fn": 5,
+            "precision": 0.9852941176470589,
+            "recall": 0.9305555555555556,
+            "f1": 0.9571428571428572,
+            "support": 72
+          },
+          "PROBLEM": {
+            "tp": 68,
+            "fp": 1,
+            "fn": 5,
+            "precision": 0.9855072463768116,
+            "recall": 0.9315068493150684,
+            "f1": 0.9577464788732394,
+            "support": 73
+          },
+          "MEDICATION": {
+            "tp": 14,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333,
+            "support": 15
+          },
+          "TEST": {
+            "tp": 33,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.825,
+            "f1": 0.9041095890410958,
+            "support": 40
+          },
+          "TREATMENT": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          },
+          "PROCEDURE": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058,
+            "support": 10
+          }
+        },
+        "micro": {
+          "tp": 198,
+          "fp": 3,
+          "fn": 22,
+          "precision": 0.9850746268656716,
+          "recall": 0.9,
+          "f1": 0.9406175771971497
+        },
+        "macro_f1": 0.9205383485346439
+      }
+    }
+  },
+  "runtime": {
+    "peak_rss_mb": 182.08984375,
+    "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+    "python": "3.13.18"
+  },
+  "error_counts_B3": {
+    "missed": 13,
+    "boundary": 1,
+    "class_confusion": 2
+  }
+}

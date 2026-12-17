@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-080
+ORDERS: Order: MRI. Clinical question: dizziness. MRI to be done. Ultrasound to be done.
+REPORT: CT scan confirmed anemia. Negative for sore throat. Likely tuberculosis. Negative for palpitations.

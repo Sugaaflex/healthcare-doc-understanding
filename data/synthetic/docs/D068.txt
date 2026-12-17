@@ -1,0 +1,10 @@
+LABORATORY REPORT
+Patient ID: SYN-068
+TEST REQUEST
+- HbA1c planned for arthritis.
+- Investigation: echocardiogram. Reason: wheezing. Result: pending.
+RESULTS
+- CT scan revealed hypothyroidism.
+- Denies wheezing.
+- Suspected diabetes.
+- Suspected tuberculosis.

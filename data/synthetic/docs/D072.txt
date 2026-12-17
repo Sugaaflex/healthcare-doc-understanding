@@ -1,0 +1,5 @@
+LABORATORY REPORT
+Patient ID: SYN-072
+INVESTIGATIONS: MRI requested for back pain. Test name: echocardiogram. Indication: cough. MRI scheduled.
+
+LAB FINDINGS: Patient denies sore throat. Probable gastritis. CT scan demonstrated asthma.

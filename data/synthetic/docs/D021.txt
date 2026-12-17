@@ -1,0 +1,12 @@
+PROGRESS NOTE
+Patient ID: SYN-021
+INTERVAL HISTORY
+- Vomiting was reported. This symptom persisted.
+- Cough and headache were observed. This symptom persisted.
+- Without fatigue, although wheezing persists.
+IMPRESSION
+- Given cetirizine for abdominal pain.
+PLAN
+- Urinalysis arranged for nausea.
+- Endoscopy advised.
+- Given aspirin for pneumonia.

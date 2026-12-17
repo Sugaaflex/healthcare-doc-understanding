@@ -1,0 +1,10 @@
+LABORATORY REPORT
+Patient ID: SYN-084
+LAB REQUEST
+- Chest X-ray arranged for rash.
+- Study: MRI. Indication: headache.
+FINDINGS
+- Ultrasound indicated tuberculosis.
+- Query pneumonia.
+- Ultrasound indicated gastritis.
+- Ultrasound indicated anemia.

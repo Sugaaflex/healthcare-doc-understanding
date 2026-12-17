@@ -1,0 +1,13 @@
+# Core
+sklearn-crfsuite>=0.5
+scikit-learn>=1.5
+pymupdf>=1.24
+pillow>=10.0
+pytesseract>=0.3.10   # needs the `tesseract` binary for scanned input (apt install tesseract-ocr)
+jsonschema>=4.20
+pandas>=2.0
+# UI
+streamlit>=1.40
+# Evaluation charts / tests
+matplotlib>=3.8
+pytest>=8.0

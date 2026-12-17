@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-079
+ORDERS: Order: HbA1c. Clinical question: vomiting. Urinalysis to be done. Blood test to be done.
+REPORT: Urinalysis confirmed diabetes. Negative for nausea. Likely gastritis. Negative for fatigue.

@@ -1,0 +1,13 @@
+PROGRESS NOTE
+Patient ID: SYN-008
+SUBJECTIVE
+- Reports rash. This symptom has worsened.
+- Denies vomiting, but reports back pain.
+- Denies chest pain, but reports abdominal pain.
+- Reports palpitations.
+IMPRESSION
+- Amoxicillin prescribed for tuberculosis.
+PLAN
+- MRI planned for fatigue.
+- Advised physiotherapy.
+- Urinalysis planned for fever.

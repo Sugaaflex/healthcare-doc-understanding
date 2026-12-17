@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-062
+LAB REQUEST: Test: blood test. Indication: fatigue. Result: not documented. Blood test was ordered.
+FINDINGS: MRI showed gastritis. CT scan showed hypothyroidism. CT scan showed hypothyroidism.

@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-063
+LAB REQUEST: Test: MRI. Indication: sore throat. Result: not documented. Urinalysis was ordered.
+FINDINGS: CT scan showed pneumonia. ECG showed bronchitis. Echocardiogram showed migraine.

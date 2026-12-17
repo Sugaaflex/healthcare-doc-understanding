@@ -1,0 +1,5 @@
+PROGRESS NOTE
+Patient ID: SYN-001
+SUBJECTIVE: No abdominal pain, but chest pain persists. Rash was recorded. This symptom persisted. No vomiting, but nausea persists.
+ASSESSMENT: Cetirizine was given for vomiting. MRI showed hypothyroidism.
+PLAN: MRI was ordered for hypothyroidism. Hydration advised.

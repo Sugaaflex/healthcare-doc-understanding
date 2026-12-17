@@ -1,0 +1,5 @@
+PROGRESS NOTE
+Patient ID: SYN-002
+SUBJECTIVE: No wheezing, but fatigue persists. Cough was recorded. This symptom persisted. No palpitations, but dizziness persists.
+ASSESSMENT: Atorvastatin was given for cough. CT scan showed pneumonia.
+PLAN: HbA1c was ordered for hypothyroidism. Physiotherapy advised.

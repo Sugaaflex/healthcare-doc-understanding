@@ -1,0 +1,5 @@
+PROGRESS NOTE
+Patient ID: SYN-003
+SUBJECTIVE: No palpitations, but wheezing persists. Fever was recorded. This symptom persisted. No back pain, but chest pain persists.
+ASSESSMENT: Aspirin was given for pneumonia. Chest X-ray showed pneumonia.
+PLAN: MRI was ordered for asthma. Dietary changes advised.

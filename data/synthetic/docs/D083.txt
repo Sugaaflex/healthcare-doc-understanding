@@ -1,0 +1,10 @@
+LABORATORY REPORT
+Patient ID: SYN-083
+LAB REQUEST
+- CT scan arranged for pneumonia.
+- Study: chest X-ray. Indication: headache.
+FINDINGS
+- ECG indicated bronchitis.
+- Query asthma.
+- Ultrasound indicated anxiety.
+- Echocardiogram indicated migraine.

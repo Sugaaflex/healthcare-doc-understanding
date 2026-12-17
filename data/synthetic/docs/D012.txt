@@ -1,0 +1,7 @@
+PROGRESS NOTE
+Patient ID: SYN-012
+COMPLAINTS: Complains of headache. This symptom persisted. Complains of abdominal pain and wheezing. This symptom persisted. Patient complains of fever. No fever; however, shortness of breath persists.
+
+ASSESSMENT: Started on insulin for gastritis. Probable migraine.
+
+MANAGEMENT: Chest X-ray requested for dizziness. Started on salbutamol for hypothyroidism.

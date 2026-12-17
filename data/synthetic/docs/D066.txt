@@ -1,0 +1,10 @@
+LABORATORY REPORT
+Patient ID: SYN-066
+TEST REQUEST
+- Urinalysis planned for pneumonia.
+- Investigation: urinalysis. Reason: shortness of breath. Result: pending.
+RESULTS
+- Urinalysis revealed gastritis.
+- Denies sore throat.
+- Suspected anemia.
+- Suspected migraine.

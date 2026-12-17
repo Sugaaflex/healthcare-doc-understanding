@@ -1,0 +1,7 @@
+PROGRESS NOTE
+Patient ID: SYN-011
+COMPLAINTS: Complains of rash. This symptom persisted. Complains of back pain and cough. This symptom persisted. Patient complains of dizziness. No shortness of breath; however, vomiting persists.
+
+ASSESSMENT: Started on metformin for dizziness. Probable diabetes.
+
+MANAGEMENT: ECG requested for fatigue. Started on aspirin for pneumonia.

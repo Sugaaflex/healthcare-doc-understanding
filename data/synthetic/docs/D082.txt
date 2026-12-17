@@ -1,0 +1,10 @@
+LABORATORY REPORT
+Patient ID: SYN-082
+LAB REQUEST
+- Lipid panel arranged for anxiety.
+- Study: MRI. Indication: cough.
+FINDINGS
+- Urinalysis indicated gastritis.
+- Query arthritis.
+- Urinalysis indicated bronchitis.
+- Chest X-ray indicated migraine.

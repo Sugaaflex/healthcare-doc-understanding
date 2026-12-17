@@ -1,0 +1,13 @@
+PROGRESS NOTE
+Patient ID: SYN-007
+SUBJECTIVE
+- Reports fever. This symptom has worsened.
+- Denies fatigue, but reports fever.
+- Denies fever, but reports sore throat.
+- Reports vomiting.
+IMPRESSION
+- Cetirizine prescribed for migraine.
+PLAN
+- Echocardiogram planned for bronchitis.
+- Advised bed rest.
+- ECG planned for anemia.

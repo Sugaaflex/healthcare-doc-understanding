@@ -1,0 +1,366 @@
+system,document_id,category,gold,pred,sentence
+B0,D026,assertion,abdominal pain:absent,abdominal pain:present,No evidence of abdominal pain.
+B0,D026,temporality,Urinalysis:planned,Urinalysis:current,Urinalysis advised for sore throat.
+B0,D026,temporality,Urinalysis:planned,Urinalysis:current,Urinalysis advised.
+B0,D026,temporality,Blood test:planned,Blood test:current,Blood test advised.
+B0,D026,missed,kidney stones:PROBLEM,,
+B0,D027,assertion,cough:absent,cough:present,No evidence of cough.
+B0,D027,temporality,Ultrasound:planned,Ultrasound:current,Ultrasound advised for tuberculosis.
+B0,D027,temporality,Blood test:planned,Blood test:current,Blood test advised.
+B0,D027,missed,Loss of appetite:SYMPTOM,,
+B0,D027,missed,Spirometry:TEST,,
+B0,D028,assertion,rash:absent,rash:present,No evidence of rash.
+B0,D028,temporality,Urinalysis:planned,Urinalysis:current,Urinalysis advised for hypothyroidism.
+B0,D028,temporality,Ultrasound:planned,Ultrasound:current,Ultrasound advised.
+B0,D028,temporality,Ultrasound:planned,Ultrasound:current,Ultrasound advised.
+B0,D029,assertion,fatigue:absent,fatigue:present,No evidence of fatigue.
+B0,D029,temporality,Echocardiogram:planned,Echocardiogram:current,Echocardiogram advised for wheezing.
+B0,D029,temporality,MRI:planned,MRI:current,MRI advised.
+B0,D029,temporality,CT scan:planned,CT scan:current,CT scan advised.
+B0,D029,missed,swelling:SYMPTOM,,
+B0,D030,assertion,rash:absent,rash:present,No evidence of rash.
+B0,D030,temporality,Blood test:planned,Blood test:current,Blood test advised for anemia.
+B0,D030,temporality,CT scan:planned,CT scan:current,CT scan advised.
+B0,D030,temporality,HbA1c:planned,HbA1c:current,HbA1c advised.
+B0,D030,missed,depression:PROBLEM,,
+B0,D056,temporality,Tuberculosis:historical,Tuberculosis:current,Tuberculosis and pneumonia.
+B0,D056,temporality,pneumonia:historical,pneumonia:current,Tuberculosis and pneumonia.
+B0,D056,temporality,Diabetes:historical,Diabetes:current,Diabetes and appendicitis.
+B0,D056,temporality,Tuberculosis:unspecified,Tuberculosis:current,Tuberculosis and migraine.
+B0,D056,experiencer,Tuberculosis:family,Tuberculosis:patient,Tuberculosis and migraine.
+B0,D056,temporality,migraine:unspecified,migraine:current,Tuberculosis and migraine.
+B0,D056,experiencer,migraine:family,migraine:patient,Tuberculosis and migraine.
+B0,D056,assertion,cough:absent,cough:present,No evidence of cough.
+B0,D056,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B0,D056,temporality,CT scan:planned,CT scan:current,CT scan advised.
+B0,D056,missed,appendicitis:PROBLEM,,
+B0,D056,missed,kidney stones:PROBLEM,,
+B0,D057,temporality,Pneumonia:historical,Pneumonia:current,Pneumonia and anemia.
+B0,D057,temporality,anemia:historical,anemia:current,Pneumonia and anemia.
+B0,D057,temporality,Hypertension:historical,Hypertension:current,Hypertension and diabetes.
+B0,D057,temporality,diabetes:historical,diabetes:current,Hypertension and diabetes.
+B0,D057,temporality,Asthma:unspecified,Asthma:current,Asthma and migraine.
+B0,D057,experiencer,Asthma:family,Asthma:patient,Asthma and migraine.
+B0,D057,temporality,migraine:unspecified,migraine:current,Asthma and migraine.
+B0,D057,experiencer,migraine:family,migraine:patient,Asthma and migraine.
+B0,D057,temporality,physiotherapy:planned,physiotherapy:current,Patient to receive physiotherapy.
+B0,D057,missed,loss of appetite:SYMPTOM,,
+B0,D057,missed,Lipid panel:TEST,,
+B0,D058,temporality,migraine:historical,migraine:current,Appendicitis and migraine.
+B0,D058,temporality,Diabetes:historical,Diabetes:current,Diabetes and pneumonia.
+B0,D058,temporality,pneumonia:historical,pneumonia:current,Diabetes and pneumonia.
+B0,D058,temporality,Anemia:unspecified,Anemia:current,Anemia and arthritis.
+B0,D058,experiencer,Anemia:family,Anemia:patient,Anemia and arthritis.
+B0,D058,temporality,arthritis:unspecified,arthritis:current,Anemia and arthritis.
+B0,D058,experiencer,arthritis:family,arthritis:patient,Anemia and arthritis.
+B0,D058,assertion,cough:absent,cough:present,No evidence of cough.
+B0,D058,temporality,bed rest:planned,bed rest:current,Patient to receive bed rest.
+B0,D058,temporality,CT scan:planned,CT scan:current,CT scan advised.
+B0,D058,missed,Appendicitis:PROBLEM,,
+B0,D059,temporality,Asthma:historical,Asthma:current,Asthma and bronchitis.
+B0,D059,temporality,bronchitis:historical,bronchitis:current,Asthma and bronchitis.
+B0,D059,temporality,Pneumonia:historical,Pneumonia:current,Pneumonia and gastritis.
+B0,D059,temporality,gastritis:historical,gastritis:current,Pneumonia and gastritis.
+B0,D059,temporality,Hypertension:unspecified,Hypertension:current,Hypertension and kidney stones.
+B0,D059,experiencer,Hypertension:family,Hypertension:patient,Hypertension and kidney stones.
+B0,D059,assertion,fatigue:absent,fatigue:present,No evidence of fatigue.
+B0,D059,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B0,D059,temporality,ECG:planned,ECG:current,ECG advised.
+B0,D059,missed,kidney stones:PROBLEM,,
+B0,D060,temporality,Migraine:historical,Migraine:current,Migraine and hypothyroidism.
+B0,D060,temporality,hypothyroidism:historical,hypothyroidism:current,Migraine and hypothyroidism.
+B0,D060,temporality,Arthritis:historical,Arthritis:current,Arthritis and diabetes.
+B0,D060,temporality,diabetes:historical,diabetes:current,Arthritis and diabetes.
+B0,D060,temporality,Anemia:unspecified,Anemia:current,Anemia and kidney stones.
+B0,D060,experiencer,Anemia:family,Anemia:patient,Anemia and kidney stones.
+B0,D060,assertion,fatigue:absent,fatigue:present,No evidence of fatigue.
+B0,D060,temporality,rest:planned,rest:current,Patient to receive rest.
+B0,D060,temporality,ECG:planned,ECG:current,ECG advised.
+B0,D060,missed,kidney stones:PROBLEM,,
+B0,D086,temporality,Blood test:planned,Blood test:current,Blood test advised for anxiety.
+B0,D086,temporality,HbA1c:planned,HbA1c:current,HbA1c advised for bronchitis.
+B0,D086,assertion,back pain:absent,back pain:present,No evidence of back pain.
+B0,D086,missed,anxiety:PROBLEM,,
+B0,D086,missed,depression:PROBLEM,,
+B0,D087,temporality,Blood test:planned,Blood test:current,Blood test advised for pneumonia.
+B0,D087,temporality,Chest X-ray:planned,Chest X-ray:current,Chest X-ray advised for hypothyroidism.
+B0,D087,assertion,wheezing:absent,wheezing:present,No evidence of wheezing.
+B0,D087,missed,Spirometry:TEST,,
+B0,D088,temporality,HbA1c:planned,HbA1c:current,HbA1c advised for migraine.
+B0,D088,temporality,Blood test:planned,Blood test:current,Blood test advised for bronchitis.
+B0,D088,assertion,fatigue:absent,fatigue:present,No evidence of fatigue.
+B0,D088,missed,kidney stones:PROBLEM,,
+B0,D089,assertion,abdominal pain:absent,abdominal pain:present,No evidence of abdominal pain.
+B0,D089,missed,Lipid panel:TEST,,
+B0,D089,missed,Spirometry:TEST,,
+B0,D089,missed,Spirometry:TEST,,
+B0,D090,temporality,Urinalysis:planned,Urinalysis:current,Urinalysis advised for fever.
+B0,D090,assertion,shortness of breath:absent,shortness of breath:present,No evidence of shortness of breath.
+B0,D090,missed,Sputum culture:TEST,,
+B0,D116,assertion,anemia:possible,anemia:present,Cannot exclude anemia.
+B0,D116,temporality,anemia:unspecified,anemia:current,Cannot exclude anemia.
+B0,D116,temporality,hypertension:historical,hypertension:current,Has a history of hypertension.
+B0,D116,temporality,Angiography:planned,Angiography:current,Angiography arranged.
+B0,D116,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B0,D117,assertion,pneumonia:possible,pneumonia:present,Cannot exclude pneumonia.
+B0,D117,temporality,pneumonia:unspecified,pneumonia:current,Cannot exclude pneumonia.
+B0,D117,temporality,bronchitis:historical,bronchitis:current,Has a history of bronchitis.
+B0,D117,temporality,Biopsy:planned,Biopsy:current,Biopsy arranged.
+B0,D117,temporality,physiotherapy:planned,physiotherapy:current,Patient to receive physiotherapy.
+B0,D118,assertion,diabetes:possible,diabetes:present,Cannot exclude diabetes.
+B0,D118,temporality,diabetes:unspecified,diabetes:current,Cannot exclude diabetes.
+B0,D118,temporality,Colonoscopy:planned,Colonoscopy:current,Colonoscopy arranged.
+B0,D118,temporality,dietary changes:planned,dietary changes:current,Patient to receive dietary changes.
+B0,D118,missed,anxiety:PROBLEM,,
+B0,D119,assertion,bronchitis:possible,bronchitis:present,Cannot exclude bronchitis.
+B0,D119,temporality,bronchitis:unspecified,bronchitis:current,Cannot exclude bronchitis.
+B0,D119,temporality,anemia:historical,anemia:current,Has a history of anemia.
+B0,D119,temporality,Lumbar puncture:planned,Lumbar puncture:current,Lumbar puncture arranged.
+B0,D119,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B0,D120,temporality,anemia:historical,anemia:current,Has a history of anemia.
+B0,D120,temporality,Endoscopy:planned,Endoscopy:current,Endoscopy arranged.
+B0,D120,missed,appendicitis:PROBLEM,,
+B0,D120,missed,counselling:TREATMENT,,
+B1,D026,assertion,abdominal pain:absent,abdominal pain:present,No evidence of abdominal pain.
+B1,D026,temporality,Urinalysis:planned,Urinalysis:current,Urinalysis advised for sore throat.
+B1,D026,temporality,Urinalysis:planned,Urinalysis:current,Urinalysis advised.
+B1,D026,temporality,Blood test:planned,Blood test:current,Blood test advised.
+B1,D026,spurious,,ongoing:SYMPTOM,
+B1,D026,spurious,,ongoing:SYMPTOM,
+B1,D026,missed,kidney stones:PROBLEM,,
+B1,D027,assertion,cough:absent,cough:present,No evidence of cough.
+B1,D027,temporality,Ultrasound:planned,Ultrasound:current,Ultrasound advised for tuberculosis.
+B1,D027,temporality,Blood test:planned,Blood test:current,Blood test advised.
+B1,D027,spurious,,ongoing:SYMPTOM,
+B1,D027,spurious,,ongoing:SYMPTOM,
+B1,D027,missed,Loss of appetite:SYMPTOM,,
+B1,D027,missed,Spirometry:TEST,,
+B1,D028,assertion,rash:absent,rash:present,No evidence of rash.
+B1,D028,temporality,Urinalysis:planned,Urinalysis:current,Urinalysis advised for hypothyroidism.
+B1,D028,temporality,Ultrasound:planned,Ultrasound:current,Ultrasound advised.
+B1,D028,temporality,Ultrasound:planned,Ultrasound:current,Ultrasound advised.
+B1,D028,spurious,,ongoing:SYMPTOM,
+B1,D028,spurious,,ongoing:SYMPTOM,
+B1,D029,assertion,fatigue:absent,fatigue:present,No evidence of fatigue.
+B1,D029,temporality,Echocardiogram:planned,Echocardiogram:current,Echocardiogram advised for wheezing.
+B1,D029,temporality,MRI:planned,MRI:current,MRI advised.
+B1,D029,temporality,CT scan:planned,CT scan:current,CT scan advised.
+B1,D029,spurious,,ongoing:SYMPTOM,
+B1,D029,spurious,,ongoing:SYMPTOM,
+B1,D029,missed,swelling:SYMPTOM,,
+B1,D030,assertion,rash:absent,rash:present,No evidence of rash.
+B1,D030,temporality,Blood test:planned,Blood test:current,Blood test advised for anemia.
+B1,D030,temporality,CT scan:planned,CT scan:current,CT scan advised.
+B1,D030,temporality,HbA1c:planned,HbA1c:current,HbA1c advised.
+B1,D030,spurious,,ongoing:SYMPTOM,
+B1,D030,spurious,,ongoing:SYMPTOM,
+B1,D030,missed,depression:PROBLEM,,
+B1,D056,temporality,Tuberculosis:historical,Tuberculosis:current,Tuberculosis and pneumonia.
+B1,D056,temporality,pneumonia:historical,pneumonia:current,Tuberculosis and pneumonia.
+B1,D056,temporality,Diabetes:historical,Diabetes:current,Diabetes and appendicitis.
+B1,D056,temporality,appendicitis:historical,appendicitis:current,Diabetes and appendicitis.
+B1,D056,temporality,Tuberculosis:unspecified,Tuberculosis:current,Tuberculosis and migraine.
+B1,D056,experiencer,Tuberculosis:family,Tuberculosis:patient,Tuberculosis and migraine.
+B1,D056,temporality,migraine:unspecified,migraine:current,Tuberculosis and migraine.
+B1,D056,experiencer,migraine:family,migraine:patient,Tuberculosis and migraine.
+B1,D056,assertion,cough:absent,cough:present,No evidence of cough.
+B1,D056,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B1,D056,temporality,CT scan:planned,CT scan:current,CT scan advised.
+B1,D056,boundary,kidney stones,stones,
+B1,D057,temporality,Pneumonia:historical,Pneumonia:current,Pneumonia and anemia.
+B1,D057,temporality,anemia:historical,anemia:current,Pneumonia and anemia.
+B1,D057,temporality,Hypertension:historical,Hypertension:current,Hypertension and diabetes.
+B1,D057,temporality,diabetes:historical,diabetes:current,Hypertension and diabetes.
+B1,D057,temporality,Asthma:unspecified,Asthma:current,Asthma and migraine.
+B1,D057,experiencer,Asthma:family,Asthma:patient,Asthma and migraine.
+B1,D057,temporality,migraine:unspecified,migraine:current,Asthma and migraine.
+B1,D057,experiencer,migraine:family,migraine:patient,Asthma and migraine.
+B1,D057,temporality,physiotherapy:planned,physiotherapy:current,Patient to receive physiotherapy.
+B1,D057,missed,loss of appetite:SYMPTOM,,
+B1,D057,missed,Lipid panel:TEST,,
+B1,D058,temporality,Appendicitis:historical,Appendicitis:current,Appendicitis and migraine.
+B1,D058,temporality,migraine:historical,migraine:current,Appendicitis and migraine.
+B1,D058,temporality,Diabetes:historical,Diabetes:current,Diabetes and pneumonia.
+B1,D058,temporality,pneumonia:historical,pneumonia:current,Diabetes and pneumonia.
+B1,D058,temporality,Anemia:unspecified,Anemia:current,Anemia and arthritis.
+B1,D058,experiencer,Anemia:family,Anemia:patient,Anemia and arthritis.
+B1,D058,temporality,arthritis:unspecified,arthritis:current,Anemia and arthritis.
+B1,D058,experiencer,arthritis:family,arthritis:patient,Anemia and arthritis.
+B1,D058,assertion,cough:absent,cough:present,No evidence of cough.
+B1,D058,temporality,bed rest:planned,bed rest:current,Patient to receive bed rest.
+B1,D058,temporality,CT scan:planned,CT scan:current,CT scan advised.
+B1,D059,temporality,Asthma:historical,Asthma:current,Asthma and bronchitis.
+B1,D059,temporality,bronchitis:historical,bronchitis:current,Asthma and bronchitis.
+B1,D059,temporality,Pneumonia:historical,Pneumonia:current,Pneumonia and gastritis.
+B1,D059,temporality,gastritis:historical,gastritis:current,Pneumonia and gastritis.
+B1,D059,temporality,Hypertension:unspecified,Hypertension:current,Hypertension and kidney stones.
+B1,D059,experiencer,Hypertension:family,Hypertension:patient,Hypertension and kidney stones.
+B1,D059,assertion,fatigue:absent,fatigue:present,No evidence of fatigue.
+B1,D059,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B1,D059,temporality,ECG:planned,ECG:current,ECG advised.
+B1,D059,missed,kidney stones:PROBLEM,,
+B1,D060,temporality,Migraine:historical,Migraine:current,Migraine and hypothyroidism.
+B1,D060,temporality,hypothyroidism:historical,hypothyroidism:current,Migraine and hypothyroidism.
+B1,D060,temporality,Arthritis:historical,Arthritis:current,Arthritis and diabetes.
+B1,D060,temporality,diabetes:historical,diabetes:current,Arthritis and diabetes.
+B1,D060,temporality,Anemia:unspecified,Anemia:current,Anemia and kidney stones.
+B1,D060,experiencer,Anemia:family,Anemia:patient,Anemia and kidney stones.
+B1,D060,assertion,fatigue:absent,fatigue:present,No evidence of fatigue.
+B1,D060,temporality,rest:planned,rest:current,Patient to receive rest.
+B1,D060,temporality,ECG:planned,ECG:current,ECG advised.
+B1,D060,missed,kidney stones:PROBLEM,,
+B1,D086,temporality,Blood test:planned,Blood test:current,Blood test advised for anxiety.
+B1,D086,temporality,HbA1c:planned,HbA1c:current,HbA1c advised for bronchitis.
+B1,D086,assertion,back pain:absent,back pain:present,No evidence of back pain.
+B1,D086,missed,depression:PROBLEM,,
+B1,D087,temporality,Blood test:planned,Blood test:current,Blood test advised for pneumonia.
+B1,D087,temporality,Chest X-ray:planned,Chest X-ray:current,Chest X-ray advised for hypothyroidism.
+B1,D087,assertion,wheezing:absent,wheezing:present,No evidence of wheezing.
+B1,D087,missed,Spirometry:TEST,,
+B1,D088,temporality,HbA1c:planned,HbA1c:current,HbA1c advised for migraine.
+B1,D088,temporality,Blood test:planned,Blood test:current,Blood test advised for bronchitis.
+B1,D088,assertion,fatigue:absent,fatigue:present,No evidence of fatigue.
+B1,D088,missed,kidney stones:PROBLEM,,
+B1,D089,assertion,abdominal pain:absent,abdominal pain:present,No evidence of abdominal pain.
+B1,D089,missed,Lipid panel:TEST,,
+B1,D089,missed,Spirometry:TEST,,
+B1,D089,missed,Spirometry:TEST,,
+B1,D090,temporality,Urinalysis:planned,Urinalysis:current,Urinalysis advised for fever.
+B1,D090,assertion,shortness of breath:absent,shortness of breath:present,No evidence of shortness of breath.
+B1,D090,missed,Sputum culture:TEST,,
+B1,D116,assertion,anemia:possible,anemia:present,Cannot exclude anemia.
+B1,D116,temporality,anemia:unspecified,anemia:current,Cannot exclude anemia.
+B1,D116,temporality,hypertension:historical,hypertension:current,Has a history of hypertension.
+B1,D116,temporality,Angiography:planned,Angiography:current,Angiography arranged.
+B1,D116,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B1,D116,spurious,,ongoing:SYMPTOM,
+B1,D117,assertion,pneumonia:possible,pneumonia:present,Cannot exclude pneumonia.
+B1,D117,temporality,pneumonia:unspecified,pneumonia:current,Cannot exclude pneumonia.
+B1,D117,temporality,bronchitis:historical,bronchitis:current,Has a history of bronchitis.
+B1,D117,temporality,Biopsy:planned,Biopsy:current,Biopsy arranged.
+B1,D117,temporality,physiotherapy:planned,physiotherapy:current,Patient to receive physiotherapy.
+B1,D117,spurious,,ongoing:SYMPTOM,
+B1,D118,assertion,diabetes:possible,diabetes:present,Cannot exclude diabetes.
+B1,D118,temporality,diabetes:unspecified,diabetes:current,Cannot exclude diabetes.
+B1,D118,temporality,Colonoscopy:planned,Colonoscopy:current,Colonoscopy arranged.
+B1,D118,temporality,dietary changes:planned,dietary changes:current,Patient to receive dietary changes.
+B1,D118,spurious,,ongoing:SYMPTOM,
+B1,D118,missed,anxiety:PROBLEM,,
+B1,D119,assertion,bronchitis:possible,bronchitis:present,Cannot exclude bronchitis.
+B1,D119,temporality,bronchitis:unspecified,bronchitis:current,Cannot exclude bronchitis.
+B1,D119,temporality,anemia:historical,anemia:current,Has a history of anemia.
+B1,D119,temporality,Lumbar puncture:planned,Lumbar puncture:current,Lumbar puncture arranged.
+B1,D119,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B1,D119,spurious,,ongoing:SYMPTOM,
+B1,D120,assertion,appendicitis:possible,appendicitis:present,Cannot exclude appendicitis.
+B1,D120,temporality,appendicitis:unspecified,appendicitis:current,Cannot exclude appendicitis.
+B1,D120,temporality,anemia:historical,anemia:current,Has a history of anemia.
+B1,D120,temporality,Endoscopy:planned,Endoscopy:current,Endoscopy arranged.
+B1,D120,spurious,,ongoing:SYMPTOM,
+B1,D120,class_confusion,counselling:TREATMENT,counselling:SYMPTOM,
+B2,D026,spurious,,ongoing:SYMPTOM,
+B2,D026,spurious,,ongoing:SYMPTOM,
+B2,D026,missed,kidney stones:PROBLEM,,
+B2,D027,spurious,,ongoing:SYMPTOM,
+B2,D027,spurious,,ongoing:SYMPTOM,
+B2,D027,missed,Loss of appetite:SYMPTOM,,
+B2,D027,missed,Spirometry:TEST,,
+B2,D028,spurious,,ongoing:SYMPTOM,
+B2,D028,spurious,,ongoing:SYMPTOM,
+B2,D029,spurious,,ongoing:SYMPTOM,
+B2,D029,spurious,,ongoing:SYMPTOM,
+B2,D029,missed,swelling:SYMPTOM,,
+B2,D030,spurious,,ongoing:SYMPTOM,
+B2,D030,spurious,,ongoing:SYMPTOM,
+B2,D030,missed,depression:PROBLEM,,
+B2,D056,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B2,D056,boundary,kidney stones,stones,
+B2,D057,temporality,physiotherapy:planned,physiotherapy:current,Patient to receive physiotherapy.
+B2,D057,missed,loss of appetite:SYMPTOM,,
+B2,D057,missed,Lipid panel:TEST,,
+B2,D058,temporality,bed rest:planned,bed rest:current,Patient to receive bed rest.
+B2,D059,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B2,D059,missed,kidney stones:PROBLEM,,
+B2,D060,temporality,rest:planned,rest:current,Patient to receive rest.
+B2,D060,missed,kidney stones:PROBLEM,,
+B2,D086,missed,depression:PROBLEM,,
+B2,D087,missed,Spirometry:TEST,,
+B2,D088,missed,kidney stones:PROBLEM,,
+B2,D089,missed,Lipid panel:TEST,,
+B2,D089,missed,Spirometry:TEST,,
+B2,D089,missed,Spirometry:TEST,,
+B2,D090,missed,Sputum culture:TEST,,
+B2,D116,assertion,anemia:possible,anemia:present,Cannot exclude anemia.
+B2,D116,temporality,anemia:unspecified,anemia:current,Cannot exclude anemia.
+B2,D116,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B2,D116,spurious,,ongoing:SYMPTOM,
+B2,D117,assertion,pneumonia:possible,pneumonia:present,Cannot exclude pneumonia.
+B2,D117,temporality,pneumonia:unspecified,pneumonia:current,Cannot exclude pneumonia.
+B2,D117,temporality,physiotherapy:planned,physiotherapy:current,Patient to receive physiotherapy.
+B2,D117,spurious,,ongoing:SYMPTOM,
+B2,D118,assertion,diabetes:possible,diabetes:present,Cannot exclude diabetes.
+B2,D118,temporality,diabetes:unspecified,diabetes:current,Cannot exclude diabetes.
+B2,D118,temporality,dietary changes:planned,dietary changes:current,Patient to receive dietary changes.
+B2,D118,spurious,,ongoing:SYMPTOM,
+B2,D118,missed,anxiety:PROBLEM,,
+B2,D119,assertion,bronchitis:possible,bronchitis:present,Cannot exclude bronchitis.
+B2,D119,temporality,bronchitis:unspecified,bronchitis:current,Cannot exclude bronchitis.
+B2,D119,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B2,D119,spurious,,ongoing:SYMPTOM,
+B2,D120,assertion,appendicitis:possible,appendicitis:present,Cannot exclude appendicitis.
+B2,D120,temporality,appendicitis:unspecified,appendicitis:current,Cannot exclude appendicitis.
+B2,D120,spurious,,ongoing:SYMPTOM,
+B2,D120,class_confusion,counselling:TREATMENT,counselling:SYMPTOM,
+B3,D026,spurious,,ongoing:SYMPTOM,
+B3,D026,spurious,,ongoing:SYMPTOM,
+B3,D026,missed,kidney stones:PROBLEM,,
+B3,D027,spurious,,ongoing:SYMPTOM,
+B3,D027,spurious,,ongoing:SYMPTOM,
+B3,D027,missed,Loss of appetite:SYMPTOM,,
+B3,D027,missed,Spirometry:TEST,,
+B3,D028,spurious,,ongoing:SYMPTOM,
+B3,D028,spurious,,ongoing:SYMPTOM,
+B3,D029,spurious,,ongoing:SYMPTOM,
+B3,D029,spurious,,ongoing:SYMPTOM,
+B3,D029,missed,swelling:SYMPTOM,,
+B3,D030,spurious,,ongoing:SYMPTOM,
+B3,D030,spurious,,ongoing:SYMPTOM,
+B3,D030,missed,depression:PROBLEM,,
+B3,D056,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B3,D056,boundary,kidney stones,stones,
+B3,D057,temporality,physiotherapy:planned,physiotherapy:current,Patient to receive physiotherapy.
+B3,D057,missed,loss of appetite:SYMPTOM,,
+B3,D057,missed,Lipid panel:TEST,,
+B3,D058,temporality,bed rest:planned,bed rest:current,Patient to receive bed rest.
+B3,D059,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B3,D059,missed,kidney stones:PROBLEM,,
+B3,D060,temporality,rest:planned,rest:current,Patient to receive rest.
+B3,D060,missed,kidney stones:PROBLEM,,
+B3,D086,missed,depression:PROBLEM,,
+B3,D087,missed,Spirometry:TEST,,
+B3,D088,missed,kidney stones:PROBLEM,,
+B3,D089,missed,Lipid panel:TEST,,
+B3,D089,missed,Spirometry:TEST,,
+B3,D089,missed,Spirometry:TEST,,
+B3,D090,missed,Sputum culture:TEST,,
+B3,D116,assertion,anemia:possible,anemia:present,Cannot exclude anemia.
+B3,D116,temporality,anemia:unspecified,anemia:current,Cannot exclude anemia.
+B3,D116,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B3,D116,spurious,,ongoing:SYMPTOM,
+B3,D117,assertion,pneumonia:possible,pneumonia:present,Cannot exclude pneumonia.
+B3,D117,temporality,pneumonia:unspecified,pneumonia:current,Cannot exclude pneumonia.
+B3,D117,temporality,physiotherapy:planned,physiotherapy:current,Patient to receive physiotherapy.
+B3,D117,spurious,,ongoing:SYMPTOM,
+B3,D118,assertion,diabetes:possible,diabetes:present,Cannot exclude diabetes.
+B3,D118,temporality,diabetes:unspecified,diabetes:current,Cannot exclude diabetes.
+B3,D118,temporality,dietary changes:planned,dietary changes:current,Patient to receive dietary changes.
+B3,D118,spurious,,ongoing:SYMPTOM,
+B3,D118,missed,anxiety:PROBLEM,,
+B3,D119,assertion,bronchitis:possible,bronchitis:present,Cannot exclude bronchitis.
+B3,D119,temporality,bronchitis:unspecified,bronchitis:current,Cannot exclude bronchitis.
+B3,D119,temporality,oxygen therapy:planned,oxygen therapy:current,Patient to receive oxygen therapy.
+B3,D119,spurious,,ongoing:SYMPTOM,
+B3,D120,assertion,appendicitis:possible,appendicitis:present,Cannot exclude appendicitis.
+B3,D120,temporality,appendicitis:unspecified,appendicitis:current,Cannot exclude appendicitis.
+B3,D120,spurious,,ongoing:SYMPTOM,
+B3,D120,class_confusion,counselling:TREATMENT,counselling:SYMPTOM,

@@ -1,0 +1,12 @@
+PROGRESS NOTE
+Patient ID: SYN-022
+INTERVAL HISTORY
+- Shortness of breath was reported. This symptom persisted.
+- Abdominal pain and cough were observed. This symptom persisted.
+- Without vomiting, although chest pain persists.
+IMPRESSION
+- Given amlodipine for pneumonia.
+PLAN
+- Spirometry arranged for palpitations.
+- Dressing change advised.
+- Given aspirin for hypertension.

@@ -1,0 +1,10 @@
+LABORATORY REPORT
+Patient ID: SYN-067
+TEST REQUEST
+- Chest X-ray planned for cough.
+- Investigation: blood test. Reason: dizziness. Result: pending.
+RESULTS
+- Blood test revealed anemia.
+- Denies back pain.
+- Suspected diabetes.
+- Suspected bronchitis.

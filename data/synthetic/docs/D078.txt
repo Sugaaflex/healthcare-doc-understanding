@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-078
+ORDERS: Order: echocardiogram. Clinical question: shortness of breath. CT scan to be done. Blood test to be done.
+REPORT: Blood test confirmed anemia. Negative for nausea. Likely arthritis. Negative for palpitations.

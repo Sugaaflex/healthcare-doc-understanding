@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-065
+LAB REQUEST: Test: ultrasound. Indication: vomiting. Result: not documented. CT scan was ordered.
+FINDINGS: Blood test showed pneumonia. HbA1c showed migraine. Urinalysis showed bronchitis.

@@ -1,0 +1,15 @@
+DISCHARGE SUMMARY
+Patient ID: SYN-036
+HISTORY
+- Past history of diabetes.
+- Tuberculosis and hypertension.
+FAMILY HISTORY
+- Father has pneumonia.
+COURSE IN HOSPITAL
+- Insulin prescribed for hypothyroidism.
+- Reports nausea.
+- Reports abdominal pain.
+DISCHARGE ADVICE
+- Biopsy scheduled.
+- Advised physiotherapy.
+- Chest X-ray planned tomorrow.

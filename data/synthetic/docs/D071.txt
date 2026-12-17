@@ -1,0 +1,5 @@
+LABORATORY REPORT
+Patient ID: SYN-071
+INVESTIGATIONS: ECG requested for tuberculosis. Test name: ECG. Indication: back pain. Ultrasound scheduled.
+
+LAB FINDINGS: Patient denies cough. Probable tuberculosis. Echocardiogram demonstrated asthma.

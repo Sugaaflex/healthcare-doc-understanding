@@ -1,0 +1,12 @@
+PROGRESS NOTE
+Patient ID: SYN-025
+INTERVAL HISTORY
+- Nausea was reported. This symptom persisted.
+- Shortness of breath and chest pain were observed. This symptom persisted.
+- Without fever, although sore throat persists.
+IMPRESSION
+- Given aspirin for cough.
+PLAN
+- MRI arranged for blurred vision.
+- Cataract surgery advised.
+- Given ibuprofen for migraine.

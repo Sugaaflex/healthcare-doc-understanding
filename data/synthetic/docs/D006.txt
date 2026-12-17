@@ -1,0 +1,13 @@
+PROGRESS NOTE
+Patient ID: SYN-006
+SUBJECTIVE
+- Reports nausea. This symptom has worsened.
+- Denies cough, but reports back pain.
+- Denies vomiting, but reports shortness of breath.
+- Reports fever.
+IMPRESSION
+- Ibuprofen prescribed for sore throat.
+PLAN
+- Blood test planned for fatigue.
+- Advised rest.
+- Ultrasound planned for headache.

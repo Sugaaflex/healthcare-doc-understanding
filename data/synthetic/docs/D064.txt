@@ -1,0 +1,4 @@
+LABORATORY REPORT
+Patient ID: SYN-064
+LAB REQUEST: Test: ultrasound. Indication: chest pain. Result: not documented. Urinalysis was ordered.
+FINDINGS: Echocardiogram showed pneumonia. Chest X-ray showed tuberculosis. MRI showed anemia.

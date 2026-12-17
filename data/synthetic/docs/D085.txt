@@ -1,0 +1,10 @@
+LABORATORY REPORT
+Patient ID: SYN-085
+LAB REQUEST
+- ECG arranged for palpitations.
+- Study: sputum culture. Indication: rash.
+FINDINGS
+- MRI indicated asthma.
+- Query bronchitis.
+- Blood test indicated appendicitis.
+- CT scan indicated migraine.

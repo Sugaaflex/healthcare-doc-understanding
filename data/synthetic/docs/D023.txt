@@ -1,0 +1,12 @@
+PROGRESS NOTE
+Patient ID: SYN-023
+INTERVAL HISTORY
+- Chest pain was reported. This symptom persisted.
+- Chest pain and palpitations were observed. This symptom persisted.
+- Without sore throat, although sore throat persists.
+IMPRESSION
+- Given ibuprofen for headache.
+PLAN
+- Ultrasound arranged for pneumonia.
+- Dressing change advised.
+- Given amoxicillin for bronchitis.

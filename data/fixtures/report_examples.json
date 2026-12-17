@@ -1,0 +1,18 @@
+[
+  {"id": "D01", "genre": "progress",  "text": "No fever. Cough persists. Paracetamol was given for headache.",
+   "expect": "fever absent; cough present; paracetamol; headache; treated_by(headache, paracetamol)"},
+  {"id": "D02", "genre": "referral",  "text": "Mother has asthma. Possible pneumonia. Chest X-ray planned.",
+   "expect": "asthma family; pneumonia possible; chest X-ray planned"},
+  {"id": "D03", "genre": "discharge", "text": "History of diabetes. Metformin was continued for diabetes. No dizziness.",
+   "expect": "diabetes historical; metformin; treated_by; dizziness absent"},
+  {"id": "D04", "genre": "laboratory","text": "Test: ECG. Indication: chest pain. Result: not documented.",
+   "expect": "ECG; chest pain; investigated_by(chest pain, ECG)"},
+  {"id": "D05", "genre": "progress",  "text": "Headache was recorded. This symptom persisted.",
+   "expect": "headache; unique coreference (corefers_to)"},
+  {"id": "D06", "genre": "progress",  "text": "Cough and headache were reported. This symptom persisted.",
+   "expect": "two symptoms; ambiguous reference -> abstain + review"},
+  {"id": "D07", "genre": "referral",  "text": "No fever, but chest pain persists.",
+   "expect": "fever absent; chest pain present (negation does not cross 'but')"},
+  {"id": "D08", "genre": "discharge", "text": "Biopsy planned; rest advised.",
+   "expect": "procedure planned; treatment planned"}
+]

@@ -1,0 +1,13 @@
+PROGRESS NOTE
+Patient ID: SYN-010
+SUBJECTIVE
+- Reports fatigue. This symptom has worsened.
+- Denies rash, but reports dizziness.
+- Denies wheezing, but reports nausea.
+- Reports headache.
+IMPRESSION
+- Cetirizine prescribed for chest pain.
+PLAN
+- Blood test planned for sore throat.
+- Advised hydration.
+- Echocardiogram planned for cough.

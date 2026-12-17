@@ -1,0 +1,5 @@
+LABORATORY REPORT
+Patient ID: SYN-087
+INVESTIGATION: Blood test advised for pneumonia. Exam: HbA1c. Reason for test: wheezing. Chest X-ray advised for hypothyroidism.
+
+INTERPRETATION: No evidence of wheezing. MRI identified asthma. Spirometry identified diabetes.

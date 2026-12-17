@@ -1,0 +1,45 @@
+{
+  "software_version": "1.0.0",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+  "sklearn": "1.10.0",
+  "sklearn_crfsuite": "0.5.0",
+  "seed": 42,
+  "split_manifest_hash": "fb5a82b01455e9274142a0c93904967ab8c6e677fdc838ebe8bbc50408e74545",
+  "model_sha256": "0fea687e128dae0f3cf025f710c34871d1e21136d88cb0633b331563145a8534",
+  "chosen_hyperparameters": {
+    "c1": 0.1,
+    "c2": 0.01,
+    "max_iter": 150,
+    "gaz_dropout": 0.25,
+    "seed": 42,
+    "algorithm": "lbfgs",
+    "n_train_sentences": 980
+  },
+  "dev_grid": [
+    {
+      "c1": 0.05,
+      "c2": 0.05,
+      "dev_strict_micro_f1": 0.9533
+    },
+    {
+      "c1": 0.1,
+      "c2": 0.1,
+      "dev_strict_micro_f1": 0.9533
+    },
+    {
+      "c1": 0.01,
+      "c2": 0.1,
+      "dev_strict_micro_f1": 0.9535
+    },
+    {
+      "c1": 0.1,
+      "c2": 0.01,
+      "dev_strict_micro_f1": 0.9555
+    }
+  ],
+  "n_train_docs": 80,
+  "n_dev_docs": 20,
+  "dictionary_terms": 58,
+  "training_wall_seconds": 2.8
+}

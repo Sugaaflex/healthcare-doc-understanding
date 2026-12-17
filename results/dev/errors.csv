@@ -1,0 +1,246 @@
+system,document_id,category,gold,pred,sentence
+B0,D021,assertion,fatigue:absent,fatigue:present,"- Without fatigue, although wheezing persists."
+B0,D021,temporality,Urinalysis:planned,Urinalysis:current,- Urinalysis arranged for nausea.
+B0,D021,temporality,Endoscopy:planned,Endoscopy:current,- Endoscopy advised.
+B0,D022,assertion,vomiting:absent,vomiting:present,"- Without vomiting, although chest pain persists."
+B0,D022,missed,Spirometry:TEST,,
+B0,D022,missed,Dressing change:PROCEDURE,,
+B0,D023,assertion,sore throat:absent,sore throat:present,"- Without sore throat, although sore throat persists."
+B0,D023,temporality,Ultrasound:planned,Ultrasound:current,- Ultrasound arranged for pneumonia.
+B0,D023,missed,Dressing change:PROCEDURE,,
+B0,D024,assertion,shortness of breath:absent,shortness of breath:present,"- Without shortness of breath, although nausea persists."
+B0,D024,temporality,Chest X-ray:planned,Chest X-ray:current,- Chest X-ray arranged for asthma.
+B0,D024,temporality,Colonoscopy:planned,Colonoscopy:current,- Colonoscopy advised.
+B0,D025,assertion,fever:absent,fever:present,"- Without fever, although sore throat persists."
+B0,D025,temporality,MRI:planned,MRI:current,- MRI arranged for blurred vision.
+B0,D025,missed,blurred vision:SYMPTOM,,
+B0,D025,missed,Cataract surgery:PROCEDURE,,
+B0,D051,temporality,hypertension:historical,hypertension:current,- Previous hypertension.
+B0,D051,temporality,Hypertension:historical,Hypertension:current,"- Hypertension, diabetes."
+B0,D051,temporality,diabetes:historical,diabetes:current,"- Hypertension, diabetes."
+B0,D051,temporality,Diabetes:unspecified,Diabetes:current,"- Diabetes, bronchitis."
+B0,D051,experiencer,Diabetes:family,Diabetes:patient,"- Diabetes, bronchitis."
+B0,D051,temporality,bronchitis:unspecified,bronchitis:current,"- Diabetes, bronchitis."
+B0,D051,experiencer,bronchitis:family,bronchitis:patient,"- Diabetes, bronchitis."
+B0,D051,temporality,blood test:planned,blood test:current,- Request blood test.
+B0,D051,temporality,Hydration:planned,Hydration:current,- Hydration was suggested.
+B0,D051,missed,losartan:MEDICATION,,
+B0,D052,temporality,migraine:historical,migraine:current,- Previous migraine.
+B0,D052,temporality,Hypothyroidism:historical,Hypothyroidism:current,"- Hypothyroidism, migraine."
+B0,D052,temporality,migraine:historical,migraine:current,"- Hypothyroidism, migraine."
+B0,D052,temporality,Bronchitis:unspecified,Bronchitis:current,"- Bronchitis, gastritis."
+B0,D052,experiencer,Bronchitis:family,Bronchitis:patient,"- Bronchitis, gastritis."
+B0,D052,temporality,gastritis:unspecified,gastritis:current,"- Bronchitis, gastritis."
+B0,D052,experiencer,gastritis:family,gastritis:patient,"- Bronchitis, gastritis."
+B0,D052,temporality,MRI:planned,MRI:current,- Request MRI.
+B0,D052,temporality,Hydration:planned,Hydration:current,- Hydration was suggested.
+B0,D053,temporality,migraine:historical,migraine:current,"- Kidney stones, migraine."
+B0,D053,temporality,Anemia:unspecified,Anemia:current,"- Anemia, pneumonia."
+B0,D053,experiencer,Anemia:family,Anemia:patient,"- Anemia, pneumonia."
+B0,D053,temporality,pneumonia:unspecified,pneumonia:current,"- Anemia, pneumonia."
+B0,D053,experiencer,pneumonia:family,pneumonia:patient,"- Anemia, pneumonia."
+B0,D053,temporality,ultrasound:planned,ultrasound:current,- Request ultrasound.
+B0,D053,temporality,Dietary changes:planned,Dietary changes:current,- Dietary changes was suggested.
+B0,D053,missed,kidney stones:PROBLEM,,
+B0,D053,missed,Kidney stones:PROBLEM,,
+B0,D054,temporality,bronchitis:historical,bronchitis:current,- Previous bronchitis.
+B0,D054,temporality,Anemia:historical,Anemia:current,"- Anemia, hypertension."
+B0,D054,temporality,hypertension:historical,hypertension:current,"- Anemia, hypertension."
+B0,D054,temporality,Pneumonia:unspecified,Pneumonia:current,"- Pneumonia, bronchitis."
+B0,D054,experiencer,Pneumonia:family,Pneumonia:patient,"- Pneumonia, bronchitis."
+B0,D054,temporality,bronchitis:unspecified,bronchitis:current,"- Pneumonia, bronchitis."
+B0,D054,experiencer,bronchitis:family,bronchitis:patient,"- Pneumonia, bronchitis."
+B0,D054,temporality,Hydration:planned,Hydration:current,- Hydration was suggested.
+B0,D054,missed,loss of appetite:SYMPTOM,,
+B0,D054,missed,spirometry:TEST,,
+B0,D055,temporality,hypertension:historical,hypertension:current,- Previous hypertension.
+B0,D055,temporality,Gastritis:historical,Gastritis:current,"- Gastritis, hypertension."
+B0,D055,temporality,hypertension:historical,hypertension:current,"- Gastritis, hypertension."
+B0,D055,temporality,Diabetes:unspecified,Diabetes:current,"- Diabetes, bronchitis."
+B0,D055,experiencer,Diabetes:family,Diabetes:patient,"- Diabetes, bronchitis."
+B0,D055,temporality,bronchitis:unspecified,bronchitis:current,"- Diabetes, bronchitis."
+B0,D055,experiencer,bronchitis:family,bronchitis:patient,"- Diabetes, bronchitis."
+B0,D055,temporality,ECG:planned,ECG:current,- Request ECG.
+B0,D055,temporality,Rest:planned,Rest:current,- Rest was suggested.
+B0,D055,missed,Loss of appetite:SYMPTOM,,
+B0,D081,temporality,Chest X-ray:planned,Chest X-ray:current,- Chest X-ray arranged for bronchitis.
+B0,D081,assertion,anemia:possible,anemia:present,- Query anemia.
+B0,D081,temporality,anemia:unspecified,anemia:current,- Query anemia.
+B0,D082,assertion,arthritis:possible,arthritis:present,- Query arthritis.
+B0,D082,temporality,arthritis:unspecified,arthritis:current,- Query arthritis.
+B0,D082,missed,Lipid panel:TEST,,
+B0,D082,missed,anxiety:PROBLEM,,
+B0,D083,temporality,CT scan:planned,CT scan:current,- CT scan arranged for pneumonia.
+B0,D083,assertion,asthma:possible,asthma:present,- Query asthma.
+B0,D083,temporality,asthma:unspecified,asthma:current,- Query asthma.
+B0,D083,missed,anxiety:PROBLEM,,
+B0,D084,temporality,Chest X-ray:planned,Chest X-ray:current,- Chest X-ray arranged for rash.
+B0,D084,assertion,pneumonia:possible,pneumonia:present,- Query pneumonia.
+B0,D084,temporality,pneumonia:unspecified,pneumonia:current,- Query pneumonia.
+B0,D085,temporality,ECG:planned,ECG:current,- ECG arranged for palpitations.
+B0,D085,assertion,bronchitis:possible,bronchitis:present,- Query bronchitis.
+B0,D085,temporality,bronchitis:unspecified,bronchitis:current,- Query bronchitis.
+B0,D085,missed,sputum culture:TEST,,
+B0,D085,missed,appendicitis:PROBLEM,,
+B0,D111,temporality,diabetes:unspecified,diabetes:current,- Maternal grandmother has diabetes.
+B0,D111,experiencer,diabetes:family,diabetes:patient,- Maternal grandmother has diabetes.
+B0,D111,temporality,anemia:historical,anemia:current,- Previous anemia.
+B0,D111,temporality,Biopsy:planned,Biopsy:current,- Biopsy advised.
+B0,D111,temporality,Hydration:planned,Hydration:current,- Hydration was suggested.
+B0,D112,temporality,pneumonia:historical,pneumonia:current,- Previous pneumonia.
+B0,D112,temporality,Endoscopy:planned,Endoscopy:current,- Endoscopy advised.
+B0,D112,temporality,Dietary changes:planned,Dietary changes:current,- Dietary changes was suggested.
+B0,D112,missed,appendicitis:PROBLEM,,
+B0,D113,temporality,diabetes:unspecified,diabetes:current,- Maternal grandmother has diabetes.
+B0,D113,experiencer,diabetes:family,diabetes:patient,- Maternal grandmother has diabetes.
+B0,D113,temporality,Appendectomy:planned,Appendectomy:current,- Appendectomy advised.
+B0,D113,temporality,Physiotherapy:planned,Physiotherapy:current,- Physiotherapy was suggested.
+B0,D113,missed,depression:PROBLEM,,
+B0,D114,temporality,hypothyroidism:unspecified,hypothyroidism:current,- Maternal grandmother has hypothyroidism.
+B0,D114,experiencer,hypothyroidism:family,hypothyroidism:patient,- Maternal grandmother has hypothyroidism.
+B0,D114,temporality,tuberculosis:historical,tuberculosis:current,- Previous tuberculosis.
+B0,D114,temporality,Lumbar puncture:planned,Lumbar puncture:current,- Lumbar puncture advised.
+B0,D114,temporality,Dietary changes:planned,Dietary changes:current,- Dietary changes was suggested.
+B0,D115,temporality,migraine:unspecified,migraine:current,- Maternal grandmother has migraine.
+B0,D115,experiencer,migraine:family,migraine:patient,- Maternal grandmother has migraine.
+B0,D115,temporality,tuberculosis:historical,tuberculosis:current,- Previous tuberculosis.
+B0,D115,temporality,Lumbar puncture:planned,Lumbar puncture:current,- Lumbar puncture advised.
+B0,D115,temporality,Physiotherapy:planned,Physiotherapy:current,- Physiotherapy was suggested.
+B1,D021,assertion,fatigue:absent,fatigue:present,"- Without fatigue, although wheezing persists."
+B1,D021,temporality,Urinalysis:planned,Urinalysis:current,- Urinalysis arranged for nausea.
+B1,D021,temporality,Endoscopy:planned,Endoscopy:current,- Endoscopy advised.
+B1,D022,assertion,vomiting:absent,vomiting:present,"- Without vomiting, although chest pain persists."
+B1,D022,missed,Spirometry:TEST,,
+B1,D022,missed,Dressing change:PROCEDURE,,
+B1,D023,assertion,sore throat:absent,sore throat:present,"- Without sore throat, although sore throat persists."
+B1,D023,temporality,Ultrasound:planned,Ultrasound:current,- Ultrasound arranged for pneumonia.
+B1,D023,missed,Dressing change:PROCEDURE,,
+B1,D024,assertion,shortness of breath:absent,shortness of breath:present,"- Without shortness of breath, although nausea persists."
+B1,D024,temporality,Chest X-ray:planned,Chest X-ray:current,- Chest X-ray arranged for asthma.
+B1,D024,temporality,Colonoscopy:planned,Colonoscopy:current,- Colonoscopy advised.
+B1,D025,assertion,fever:absent,fever:present,"- Without fever, although sore throat persists."
+B1,D025,temporality,MRI:planned,MRI:current,- MRI arranged for blurred vision.
+B1,D025,missed,blurred vision:SYMPTOM,,
+B1,D025,missed,Cataract surgery:PROCEDURE,,
+B1,D051,temporality,hypertension:historical,hypertension:current,- Previous hypertension.
+B1,D051,temporality,Hypertension:historical,Hypertension:current,"- Hypertension, diabetes."
+B1,D051,temporality,diabetes:historical,diabetes:current,"- Hypertension, diabetes."
+B1,D051,temporality,Diabetes:unspecified,Diabetes:current,"- Diabetes, bronchitis."
+B1,D051,experiencer,Diabetes:family,Diabetes:patient,"- Diabetes, bronchitis."
+B1,D051,temporality,bronchitis:unspecified,bronchitis:current,"- Diabetes, bronchitis."
+B1,D051,experiencer,bronchitis:family,bronchitis:patient,"- Diabetes, bronchitis."
+B1,D051,temporality,blood test:planned,blood test:current,- Request blood test.
+B1,D051,temporality,Hydration:planned,Hydration:current,- Hydration was suggested.
+B1,D051,missed,losartan:MEDICATION,,
+B1,D052,temporality,migraine:historical,migraine:current,- Previous migraine.
+B1,D052,temporality,Hypothyroidism:historical,Hypothyroidism:current,"- Hypothyroidism, migraine."
+B1,D052,temporality,migraine:historical,migraine:current,"- Hypothyroidism, migraine."
+B1,D052,temporality,Bronchitis:unspecified,Bronchitis:current,"- Bronchitis, gastritis."
+B1,D052,experiencer,Bronchitis:family,Bronchitis:patient,"- Bronchitis, gastritis."
+B1,D052,temporality,gastritis:unspecified,gastritis:current,"- Bronchitis, gastritis."
+B1,D052,experiencer,gastritis:family,gastritis:patient,"- Bronchitis, gastritis."
+B1,D052,temporality,MRI:planned,MRI:current,- Request MRI.
+B1,D052,temporality,Hydration:planned,Hydration:current,- Hydration was suggested.
+B1,D053,temporality,migraine:historical,migraine:current,"- Kidney stones, migraine."
+B1,D053,temporality,Anemia:unspecified,Anemia:current,"- Anemia, pneumonia."
+B1,D053,experiencer,Anemia:family,Anemia:patient,"- Anemia, pneumonia."
+B1,D053,temporality,pneumonia:unspecified,pneumonia:current,"- Anemia, pneumonia."
+B1,D053,experiencer,pneumonia:family,pneumonia:patient,"- Anemia, pneumonia."
+B1,D053,temporality,ultrasound:planned,ultrasound:current,- Request ultrasound.
+B1,D053,temporality,Dietary changes:planned,Dietary changes:current,- Dietary changes was suggested.
+B1,D053,boundary,kidney stones,stones,
+B1,D053,missed,Kidney stones:PROBLEM,,
+B1,D054,temporality,bronchitis:historical,bronchitis:current,- Previous bronchitis.
+B1,D054,temporality,Anemia:historical,Anemia:current,"- Anemia, hypertension."
+B1,D054,temporality,hypertension:historical,hypertension:current,"- Anemia, hypertension."
+B1,D054,temporality,Pneumonia:unspecified,Pneumonia:current,"- Pneumonia, bronchitis."
+B1,D054,experiencer,Pneumonia:family,Pneumonia:patient,"- Pneumonia, bronchitis."
+B1,D054,temporality,bronchitis:unspecified,bronchitis:current,"- Pneumonia, bronchitis."
+B1,D054,experiencer,bronchitis:family,bronchitis:patient,"- Pneumonia, bronchitis."
+B1,D054,temporality,Hydration:planned,Hydration:current,- Hydration was suggested.
+B1,D054,class_confusion,spirometry:TEST,spirometry:PROBLEM,
+B1,D054,missed,loss of appetite:SYMPTOM,,
+B1,D055,temporality,hypertension:historical,hypertension:current,- Previous hypertension.
+B1,D055,temporality,Gastritis:historical,Gastritis:current,"- Gastritis, hypertension."
+B1,D055,temporality,hypertension:historical,hypertension:current,"- Gastritis, hypertension."
+B1,D055,temporality,Diabetes:unspecified,Diabetes:current,"- Diabetes, bronchitis."
+B1,D055,experiencer,Diabetes:family,Diabetes:patient,"- Diabetes, bronchitis."
+B1,D055,temporality,bronchitis:unspecified,bronchitis:current,"- Diabetes, bronchitis."
+B1,D055,experiencer,bronchitis:family,bronchitis:patient,"- Diabetes, bronchitis."
+B1,D055,temporality,ECG:planned,ECG:current,- Request ECG.
+B1,D055,class_confusion,Rest:TREATMENT,Rest:MEDICATION,
+B1,D055,missed,Loss of appetite:SYMPTOM,,
+B1,D081,temporality,Chest X-ray:planned,Chest X-ray:current,- Chest X-ray arranged for bronchitis.
+B1,D081,assertion,anemia:possible,anemia:present,- Query anemia.
+B1,D081,temporality,anemia:unspecified,anemia:current,- Query anemia.
+B1,D082,assertion,arthritis:possible,arthritis:present,- Query arthritis.
+B1,D082,temporality,arthritis:unspecified,arthritis:current,- Query arthritis.
+B1,D082,missed,Lipid panel:TEST,,
+B1,D083,temporality,CT scan:planned,CT scan:current,- CT scan arranged for pneumonia.
+B1,D083,assertion,asthma:possible,asthma:present,- Query asthma.
+B1,D083,temporality,asthma:unspecified,asthma:current,- Query asthma.
+B1,D083,missed,anxiety:PROBLEM,,
+B1,D084,temporality,Chest X-ray:planned,Chest X-ray:current,- Chest X-ray arranged for rash.
+B1,D084,assertion,pneumonia:possible,pneumonia:present,- Query pneumonia.
+B1,D084,temporality,pneumonia:unspecified,pneumonia:current,- Query pneumonia.
+B1,D085,temporality,ECG:planned,ECG:current,- ECG arranged for palpitations.
+B1,D085,assertion,bronchitis:possible,bronchitis:present,- Query bronchitis.
+B1,D085,temporality,bronchitis:unspecified,bronchitis:current,- Query bronchitis.
+B1,D085,missed,sputum culture:TEST,,
+B1,D111,temporality,diabetes:unspecified,diabetes:current,- Maternal grandmother has diabetes.
+B1,D111,experiencer,diabetes:family,diabetes:patient,- Maternal grandmother has diabetes.
+B1,D111,temporality,anemia:historical,anemia:current,- Previous anemia.
+B1,D111,temporality,Biopsy:planned,Biopsy:current,- Biopsy advised.
+B1,D111,temporality,Hydration:planned,Hydration:current,- Hydration was suggested.
+B1,D112,temporality,appendicitis:unspecified,appendicitis:current,- Maternal grandmother has appendicitis.
+B1,D112,experiencer,appendicitis:family,appendicitis:patient,- Maternal grandmother has appendicitis.
+B1,D112,temporality,pneumonia:historical,pneumonia:current,- Previous pneumonia.
+B1,D112,temporality,Endoscopy:planned,Endoscopy:current,- Endoscopy advised.
+B1,D112,temporality,Dietary changes:planned,Dietary changes:current,- Dietary changes was suggested.
+B1,D113,temporality,diabetes:unspecified,diabetes:current,- Maternal grandmother has diabetes.
+B1,D113,experiencer,diabetes:family,diabetes:patient,- Maternal grandmother has diabetes.
+B1,D113,temporality,Appendectomy:planned,Appendectomy:current,- Appendectomy advised.
+B1,D113,temporality,Physiotherapy:planned,Physiotherapy:current,- Physiotherapy was suggested.
+B1,D113,missed,depression:PROBLEM,,
+B1,D114,temporality,hypothyroidism:unspecified,hypothyroidism:current,- Maternal grandmother has hypothyroidism.
+B1,D114,experiencer,hypothyroidism:family,hypothyroidism:patient,- Maternal grandmother has hypothyroidism.
+B1,D114,temporality,tuberculosis:historical,tuberculosis:current,- Previous tuberculosis.
+B1,D114,temporality,Lumbar puncture:planned,Lumbar puncture:current,- Lumbar puncture advised.
+B1,D114,temporality,Dietary changes:planned,Dietary changes:current,- Dietary changes was suggested.
+B1,D115,temporality,migraine:unspecified,migraine:current,- Maternal grandmother has migraine.
+B1,D115,experiencer,migraine:family,migraine:patient,- Maternal grandmother has migraine.
+B1,D115,temporality,tuberculosis:historical,tuberculosis:current,- Previous tuberculosis.
+B1,D115,temporality,Lumbar puncture:planned,Lumbar puncture:current,- Lumbar puncture advised.
+B1,D115,temporality,Physiotherapy:planned,Physiotherapy:current,- Physiotherapy was suggested.
+B2,D022,missed,Spirometry:TEST,,
+B2,D022,missed,Dressing change:PROCEDURE,,
+B2,D023,missed,Dressing change:PROCEDURE,,
+B2,D025,missed,blurred vision:SYMPTOM,,
+B2,D025,missed,Cataract surgery:PROCEDURE,,
+B2,D051,missed,losartan:MEDICATION,,
+B2,D053,boundary,kidney stones,stones,
+B2,D053,missed,Kidney stones:PROBLEM,,
+B2,D054,class_confusion,spirometry:TEST,spirometry:PROBLEM,
+B2,D054,missed,loss of appetite:SYMPTOM,,
+B2,D055,class_confusion,Rest:TREATMENT,Rest:MEDICATION,
+B2,D055,missed,Loss of appetite:SYMPTOM,,
+B2,D082,missed,Lipid panel:TEST,,
+B2,D083,missed,anxiety:PROBLEM,,
+B2,D085,missed,sputum culture:TEST,,
+B2,D113,missed,depression:PROBLEM,,
+B3,D022,missed,Spirometry:TEST,,
+B3,D022,missed,Dressing change:PROCEDURE,,
+B3,D023,missed,Dressing change:PROCEDURE,,
+B3,D025,missed,blurred vision:SYMPTOM,,
+B3,D025,missed,Cataract surgery:PROCEDURE,,
+B3,D051,missed,losartan:MEDICATION,,
+B3,D053,boundary,kidney stones,stones,
+B3,D053,missed,Kidney stones:PROBLEM,,
+B3,D054,class_confusion,spirometry:TEST,spirometry:PROBLEM,
+B3,D054,missed,loss of appetite:SYMPTOM,,
+B3,D055,class_confusion,Rest:TREATMENT,Rest:MEDICATION,
+B3,D055,missed,Loss of appetite:SYMPTOM,,
+B3,D082,missed,Lipid panel:TEST,,
+B3,D083,missed,anxiety:PROBLEM,,
+B3,D085,missed,sputum culture:TEST,,
+B3,D113,missed,depression:PROBLEM,,

@@ -1,0 +1,5 @@
+PROGRESS NOTE
+Patient ID: SYN-004
+SUBJECTIVE: No sore throat, but sore throat persists. Headache was recorded. This symptom persisted. No fever, but cough persists.
+ASSESSMENT: Amlodipine was given for palpitations. CT scan showed bronchitis.
+PLAN: Blood test was ordered for hypertension. Physiotherapy advised.
