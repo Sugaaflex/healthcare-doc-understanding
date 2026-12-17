@@ -3,6 +3,8 @@
 > **Research prototype — not a clinical tool.** It runs on *fictional / authorised* text and produces
 > evidence-linked **candidate** facts for human review. It does not diagnose, recommend treatment, or update records.
 
+Repository: https://github.com/Sugaaflex/healthcare-doc-understanding
+
 Statistical-NLP micro-project (M.Tech Sem I, Shah & Anchor Kutchhi Engineering College). Author: Chirag Mithilesh Varma
 (126MTCM1001) · Guide: Dr. Shashikant Radke.
 This repository implements the design from the Stage-3 report and **measures** what the report left as pending.
